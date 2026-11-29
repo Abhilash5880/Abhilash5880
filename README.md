@@ -38,7 +38,7 @@
 ## Quick Links
 
 - Portfolio: https://abhilash-palit.vercel.app/
-- Resume: https://drive.google.com/file/d/1sbgvhexIr191JJW0Xd5J7Oh01JKVRrv_/view?usp=drive_link
+- Resume: [https://drive.google.com/file/d/1sbgvhexIr191JJW0Xd5J7Oh01JKVRrv_/view?usp=drive_link](https://drive.google.com/file/d/1v1PuaPXEYRCOd1ebFUMzthdqwO2X1t9v/view?usp=drive_link)
 - Email: abhilashpalit80@gmail.com
 
 ---
